@@ -1,0 +1,10 @@
+# Third-party patterns adapted in this project
+
+All three are MIT licensed. Code was rewritten for plain CSS (no Tailwind).
+
+- "Spotlight" from ibelick/motion-primitives (MIT): src/components/ui/Spotlight.tsx
+- "Border Beam" from magicuidesign/magicui (MIT, Copyright (c) Magic UI): src/components/ui/BorderBeam.tsx
+- "Soft Blur In" from SmoothUI (MIT, Copyright (c) 2024 Eduardo Calvo): src/components/ui/SoftBlurIn.tsx
+
+The MIT License permits use, copy, modification and distribution provided the copyright and permission notice are kept.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

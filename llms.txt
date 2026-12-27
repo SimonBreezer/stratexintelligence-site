@@ -1,0 +1,35 @@
+# Stratex Intelligence
+> Stratex Intelligence is a Montreal-based AI consulting firm that helps leadership teams put AI to work: workshops for leaders, AI-assisted automation, R&D, visibility on Google and in AI assistants (SEO/GEO), and more.
+
+## Services
+- [AI solutions](https://www.stratexintelligence.com/solutions): AI agent development, process automation, AI-assisted app development, AI strategy and roadmap.
+- [AI workshops for leadership teams](https://www.stratexintelligence.com/ai-workshops)
+- [Applied R&D and IP-process support](https://www.stratexintelligence.com/research-and-development)
+- [AI receptionist](https://www.stratexintelligence.com/ai-receptionist)
+- [AI security and governance](https://www.stratexintelligence.com/ai-security-governance)
+- Visibility on Google and in AI assistants (SEO/GEO), in English and Quebec French.
+
+## Learn
+- [Blog](https://www.stratexintelligence.com/blog): practical articles on AI for business leaders.
+- [Knowledge wiki](https://www.stratexintelligence.com/knowledge-wiki): short, answer-first notes on AI, search and operations.
+- [AI proficiency self-assessment](https://www.stratexintelligence.com/ai-proficiency-assessment)
+- [Vision](https://www.stratexintelligence.com/vision)
+
+## Contact
+- [Get started](https://www.stratexintelligence.com/get-started) · info@stratexintelligence.com
+- Service area: Montreal, in person or online. No public street address.
+
+## Français
+> Stratex Intelligence est une firme de conseil en IA basée à Montréal qui aide les équipes de direction à mettre l'IA au travail : ateliers pour dirigeants, automatisation assistée par l'IA, R&D, visibilité sur Google et dans les assistants IA (SEO/GEO), et plus encore.
+
+- [Accueil](https://www.stratexintelligence.com/fr)
+- [Solutions IA](https://www.stratexintelligence.com/fr/solutions)
+- [Ateliers IA pour équipes de direction](https://www.stratexintelligence.com/fr/ateliers-ia)
+- [R-D appliquée et processus PI](https://www.stratexintelligence.com/fr/recherche-et-developpement)
+- [Réceptionniste IA](https://www.stratexintelligence.com/fr/receptionniste-ia)
+- [Sécurité et gouvernance de l'IA](https://www.stratexintelligence.com/fr/securite-gouvernance-ia)
+- [Blogue](https://www.stratexintelligence.com/fr/blogue)
+- [Wiki des connaissances](https://www.stratexintelligence.com/fr/wiki-des-connaissances)
+- [Autodiagnostic IA](https://www.stratexintelligence.com/fr/ai-proficiency-assessment)
+- [Vision](https://www.stratexintelligence.com/fr/vision)
+- [Commencer](https://www.stratexintelligence.com/fr/commencer)
